@@ -10,6 +10,7 @@
 - `agent_docs/guides/dod.md` — критерии завершенности (DoD).
 - `agent_docs/guides/archiving-and-temp.md` — архивация и временные файлы.
 - `agent_docs/guides/structure.md` — рекомендуемая структура диплома и подсказки по разделам.
+- `agent_docs/guides/bibliography.md` — оформление списка литературы (расположение, группировка, источники на др. языках).
 
 ## Шаблоны
 - `agent_docs/templates/work-history.md`
